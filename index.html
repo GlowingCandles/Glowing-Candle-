@@ -137,7 +137,7 @@ button.dorder{font:inherit;font-weight:600;border:0;cursor:pointer}
 <body>
 <header>
   <nav><button id="moodbtn" class="moodbtn" type="button" onclick="openMood()">Mood board</button></nav>
-  <img class="logo" src="images/img-01.jpg" alt="Glowing Candle logo">
+  <img class="logo" src="img-01.jpg" alt="Glowing Candle logo">
   <h1 data-en="Glowing Candle" data-ar="شموع متوهجة">Glowing Candle</h1>
   <p data-en="Handmade candles that make any room feel calm." data-ar="شموع مصنوعة يدويًا تمنح أي غرفة هدوءًا ودفئًا.">Handmade candles that make any room feel calm.</p>
   <a class="btn" href="#shop" data-en="Shop candles" data-ar="تسوّقي الشموع">Shop candles</a> <a class="btn alt" href="#custom-orders" data-en="Custom orders" data-ar="طلبات خاصة">Custom orders</a>
@@ -180,19 +180,19 @@ button.dorder{font:inherit;font-weight:600;border:0;cursor:pointer}
 <div id="detail" class="detail" role="dialog" aria-modal="true" aria-hidden="true"></div>
 <script>
 var P=[
- {en:"Jar candle",ar:"شمعة الجار",cls:"",price:250,opts:[{img:"images/img-02.jpg"},{img:"images/img-03.jpg"},{img:"images/img-04.jpg"},{img:"images/img-05.jpg"}]},
- {en:"Mandala tin candle",ar:"شمعة علبة الماندالا",cls:"",price:100,opts:[{c:"#9b4f9f",n:["Purple","بنفسجي"],img:"images/img-06.jpg"},{c:"#2f4f9a",n:["Blue","أزرق"],img:"images/img-07.jpg"},{c:"#2f7a4a",n:["Green","أخضر"],img:"images/img-08.jpg"},{br:1,n:["Magenta mandala tin","علبة ماندالا فوشيا"],img:"images/img-09.jpg"},{n:["Blue mandala tin","علبة ماندالا أزرق"],img:"images/img-10.jpg"},{n:["Red mandala tin","علبة ماندالا أحمر"],img:"images/img-11.jpg"}]},
- {en:"Glitter flower candles",ar:"شموع الزهور اللامعة",cls:"wide",price:35,opts:[{c:"#E79AB8",n:["Pink","وردي"]},{c:"#7FA8D6",n:["Blue","أزرق"]},{c:"#9B7BC0",n:["Purple","بنفسجي"]},{c:"#C0392B",n:["Red","أحمر"]},{c:"#7FBF8A",n:["Green","أخضر"]},{c:"#F2D04A",n:["Yellow","أصفر"]},{c:"#F08A3C",n:["Orange","برتقالي"]}],img:"images/img-12.jpg"},
- {en:"Daisy candles",ar:"شموع الأقحوان",cls:"wide",price:35,opts:[{c:"#E79AB8",n:["Pink","وردي"]},{c:"#7FA8D6",n:["Blue","أزرق"]},{c:"#9B7BC0",n:["Purple","بنفسجي"]},{c:"#C0392B",n:["Red","أحمر"]},{c:"#7FBF8A",n:["Green","أخضر"]},{c:"#F2D04A",n:["Yellow","أصفر"]},{c:"#F08A3C",n:["Orange","برتقالي"]}],img:"images/img-13.jpg"},
- {en:"Heart clover candles",ar:"شموع البرسيم القلبي",cls:"wide",price:35,opts:[{c:"#E79AB8",n:["Pink","وردي"]},{c:"#7FA8D6",n:["Blue","أزرق"]},{c:"#9B7BC0",n:["Purple","بنفسجي"]},{c:"#C0392B",n:["Red","أحمر"]},{c:"#7FBF8A",n:["Green","أخضر"]},{c:"#F2D04A",n:["Yellow","أصفر"]},{c:"#F08A3C",n:["Orange","برتقالي"]}],img:"images/img-14.jpg"},
- {en:"Birthday candle",ar:"شمعة عيد الميلاد",cls:"",price:45,opts:[{c:"#f1b9a8",n:["Pink daisy","أقحوان وردي"],img:"images/img-15.jpg"},{c:"#8b1a2b",n:["Tulip","توليب"],img:"images/img-16.jpg"},{n:["Glitter flower candle","شمعة الزهرة اللامعة"],img:"images/img-17.jpg"},{n:["Bow candle","شمعة الفيونكة"],img:"images/img-18.jpg"}]},
- {en:"Mini sea jar candle",ar:"شمعة الجار الصغير البحري",cls:"",price:70,img:"images/img-19.jpg"},
- {en:"Seashell candles",ar:"شموع الصدف",cls:"wide",price:50,opts:[{c:"#E79AB8",n:["Pink","وردي"]},{c:"#7FA8D6",n:["Blue","أزرق"]},{c:"#9B7BC0",n:["Purple","بنفسجي"]},{c:"#C0392B",n:["Red","أحمر"]},{c:"#7FBF8A",n:["Green","أخضر"]},{c:"#F2D04A",n:["Yellow","أصفر"]},{c:"#F08A3C",n:["Orange","برتقالي"]}],img:"images/img-20.jpg"},
- {en:"Mini jar candles",ar:"شموع الجرار الصغيرة",cls:"wide",price:50,img:"images/img-21.jpg"},
- {en:"Seashell gel candle",ar:"شمعة جل الصدف",cls:"wide",price:60,img:"images/img-22.jpg"},
- {en:"Rose candles",ar:"شموع الورد",cls:"wide",price:35,opts:[{c:"#E79AB8",n:["Pink","وردي"]},{c:"#7FA8D6",n:["Blue","أزرق"]},{c:"#9B7BC0",n:["Purple","بنفسجي"]},{c:"#C0392B",n:["Red","أحمر"]},{c:"#7FBF8A",n:["Green","أخضر"]},{c:"#F2D04A",n:["Yellow","أصفر"]},{c:"#F08A3C",n:["Orange","برتقالي"]}],img:"images/img-23.jpg"},
- {en:"Wax melts (10 sets)",ar:"شمع ذائب",cls:"",price:50,opts:[{c:"#E79AB8",n:["Pink","وردي"]},{c:"#7FA8D6",n:["Blue","أزرق"]},{c:"#9B7BC0",n:["Purple","بنفسجي"]},{c:"#C0392B",n:["Red","أحمر"]},{c:"#7FBF8A",n:["Green","أخضر"]},{c:"#F2D04A",n:["Yellow","أصفر"]},{c:"#F08A3C",n:["Orange","برتقالي"]}],lab1:"Choose a color",shapes:["Flower","Bow","Mixed flowers & bows"],gallery:[{img:"images/img-24.jpg",cap:"Available shapes"}],img:"images/img-25.jpg"},
- {en:"New Year candles",ar:"شموع رأس السنة",cls:"",price:35,opts:[{n:["Gingerbread man","رجل الزنجبيل"],img:"images/img-26.jpg"},{n:["Snowflake","ندفة الثلج"],img:"images/img-27.jpg"},{n:["Santa","سانتا"],img:"images/img-28.jpg"},{n:["Christmas tree","شجرة الكريسماس"],img:"images/img-29.jpg"}]}];
+ {en:"Jar candle",ar:"شمعة الجار",cls:"",price:250,opts:[{img:"img-02.jpg"},{img:"img-03.jpg"},{img:"img-04.jpg"},{img:"img-05.jpg"}]},
+ {en:"Mandala tin candle",ar:"شمعة علبة الماندالا",cls:"",price:100,opts:[{c:"#9b4f9f",n:["Purple","بنفسجي"],img:"img-06.jpg"},{c:"#2f4f9a",n:["Blue","أزرق"],img:"img-07.jpg"},{c:"#2f7a4a",n:["Green","أخضر"],img:"img-08.jpg"},{br:1,n:["Magenta mandala tin","علبة ماندالا فوشيا"],img:"img-09.jpg"},{n:["Blue mandala tin","علبة ماندالا أزرق"],img:"img-10.jpg"},{n:["Red mandala tin","علبة ماندالا أحمر"],img:"img-11.jpg"}]},
+ {en:"Glitter flower candles",ar:"شموع الزهور اللامعة",cls:"wide",price:35,opts:[{c:"#E79AB8",n:["Pink","وردي"]},{c:"#7FA8D6",n:["Blue","أزرق"]},{c:"#9B7BC0",n:["Purple","بنفسجي"]},{c:"#C0392B",n:["Red","أحمر"]},{c:"#7FBF8A",n:["Green","أخضر"]},{c:"#F2D04A",n:["Yellow","أصفر"]},{c:"#F08A3C",n:["Orange","برتقالي"]}],img:"img-12.jpg"},
+ {en:"Daisy candles",ar:"شموع الأقحوان",cls:"wide",price:35,opts:[{c:"#E79AB8",n:["Pink","وردي"]},{c:"#7FA8D6",n:["Blue","أزرق"]},{c:"#9B7BC0",n:["Purple","بنفسجي"]},{c:"#C0392B",n:["Red","أحمر"]},{c:"#7FBF8A",n:["Green","أخضر"]},{c:"#F2D04A",n:["Yellow","أصفر"]},{c:"#F08A3C",n:["Orange","برتقالي"]}],img:"img-13.jpg"},
+ {en:"Heart clover candles",ar:"شموع البرسيم القلبي",cls:"wide",price:35,opts:[{c:"#E79AB8",n:["Pink","وردي"]},{c:"#7FA8D6",n:["Blue","أزرق"]},{c:"#9B7BC0",n:["Purple","بنفسجي"]},{c:"#C0392B",n:["Red","أحمر"]},{c:"#7FBF8A",n:["Green","أخضر"]},{c:"#F2D04A",n:["Yellow","أصفر"]},{c:"#F08A3C",n:["Orange","برتقالي"]}],img:"img-14.jpg"},
+ {en:"Birthday candle",ar:"شمعة عيد الميلاد",cls:"",price:45,opts:[{c:"#f1b9a8",n:["Pink daisy","أقحوان وردي"],img:"img-15.jpg"},{c:"#8b1a2b",n:["Tulip","توليب"],img:"img-16.jpg"},{n:["Glitter flower candle","شمعة الزهرة اللامعة"],img:"img-17.jpg"},{n:["Bow candle","شمعة الفيونكة"],img:"img-18.jpg"}]},
+ {en:"Mini sea jar candle",ar:"شمعة الجار الصغير البحري",cls:"",price:70,img:"img-19.jpg"},
+ {en:"Seashell candles",ar:"شموع الصدف",cls:"wide",price:50,opts:[{c:"#E79AB8",n:["Pink","وردي"]},{c:"#7FA8D6",n:["Blue","أزرق"]},{c:"#9B7BC0",n:["Purple","بنفسجي"]},{c:"#C0392B",n:["Red","أحمر"]},{c:"#7FBF8A",n:["Green","أخضر"]},{c:"#F2D04A",n:["Yellow","أصفر"]},{c:"#F08A3C",n:["Orange","برتقالي"]}],img:"img-20.jpg"},
+ {en:"Mini jar candles",ar:"شموع الجرار الصغيرة",cls:"wide",price:50,img:"img-21.jpg"},
+ {en:"Seashell gel candle",ar:"شمعة جل الصدف",cls:"wide",price:60,img:"img-22.jpg"},
+ {en:"Rose candles",ar:"شموع الورد",cls:"wide",price:35,opts:[{c:"#E79AB8",n:["Pink","وردي"]},{c:"#7FA8D6",n:["Blue","أزرق"]},{c:"#9B7BC0",n:["Purple","بنفسجي"]},{c:"#C0392B",n:["Red","أحمر"]},{c:"#7FBF8A",n:["Green","أخضر"]},{c:"#F2D04A",n:["Yellow","أصفر"]},{c:"#F08A3C",n:["Orange","برتقالي"]}],img:"img-23.jpg"},
+ {en:"Wax melts (10 sets)",ar:"شمع ذائب",cls:"",price:50,opts:[{c:"#E79AB8",n:["Pink","وردي"]},{c:"#7FA8D6",n:["Blue","أزرق"]},{c:"#9B7BC0",n:["Purple","بنفسجي"]},{c:"#C0392B",n:["Red","أحمر"]},{c:"#7FBF8A",n:["Green","أخضر"]},{c:"#F2D04A",n:["Yellow","أصفر"]},{c:"#F08A3C",n:["Orange","برتقالي"]}],lab1:"Choose a color",shapes:["Flower","Bow","Mixed flowers & bows"],gallery:[{img:"img-24.jpg",cap:"Available shapes"}],img:"img-25.jpg"},
+ {en:"New Year candles",ar:"شموع رأس السنة",cls:"",price:35,opts:[{n:["Gingerbread man","رجل الزنجبيل"],img:"img-26.jpg"},{n:["Snowflake","ندفة الثلج"],img:"img-27.jpg"},{n:["Santa","سانتا"],img:"img-28.jpg"},{n:["Christmas tree","شجرة الكريسماس"],img:"img-29.jpg"}]}];
 P=[P[0],P[1],P[5],P[6],P[2],P[3],P[4],P[10],P[7],P[8],P[9],P[11],P[12]];
 var T={en:{price:"Price coming soon",order:"Order on Instagram",sw:"العربية",photo:"Photo",back:"Back",opt:"options",pick:"Choose an option",qty:"Quantity",cnote:"Customization (optional)",cph:"e.g. name on the tag, specific colors",creq:"Custom order request",onreq:"Price on request",cn:"Customization",add:"Add to order",added:"Added to your order",view:"View order",yorder:"Your order",empty:"Your order is empty.",send:"Send order on Instagram",unp:"Some items don’t have a price yet; we’ll confirm it in the chat.",rem:"Remove",hello:"Hello! I’d like to order:",looks:"Colors",ln:["Purple","Plum & Sand","Ocean & Sand","Bisque & Clay","Cognac & Alabaster","Plum, Taupe & Cream"],total:"Total",less:"Decrease",more2:"Increase",copied:"Order message copied. Paste it in the Instagram chat."},ar:{price:"السعر قريبًا",order:"اطلبي عبر إنستجرام",sw:"English",photo:"صورة",back:"رجوع",opt:"خيارات",pick:"اختاري الخيار",qty:"الكمية",cnote:"تخصيص (اختياري)",cph:"مثال: اسم على البطاقة، ألوان محددة",creq:"طلب خاص",onreq:"السعر عند الطلب",cn:"تخصيص",add:"أضيفي إلى الطلب",added:"تمت الإضافة إلى طلبك",view:"عرض الطلب",yorder:"طلبك",empty:"طلبك فارغ.",send:"أرسلي الطلب عبر إنستجرام",unp:"بعض المنتجات بلا سعر بعد، سنؤكده في المحادثة.",rem:"حذف",hello:"مرحبًا! أود طلب:",looks:"الألوان",ln:["بنفسجي","عنابي ورملي","أزرق ورملي","بيسك وطيني","كونياك وألباستر","عنابي، توب وكريمي"],total:"الإجمالي",less:"إنقاص",more2:"زيادة",copied:"تم نسخ رسالة الطلب. الصقيها في محادثة إنستجرام."}};
 function money(n,l){return n.toLocaleString(l==="ar"?"ar-EG":"en-US")+" "+(l==="ar"?"ج.م":"EGP")}
@@ -277,27 +277,27 @@ var moodOpen=false;
 function openMood(){moodOpen=true;document.getElementById("moodp").classList.add("open");document.getElementById("moodbk").classList.add("open");document.getElementById("moodp").setAttribute("aria-hidden","false");document.documentElement.style.overflow="hidden";document.documentElement.classList.add("moodopen");setTimeout(function(){var b=document.querySelector("#moodp .back");if(b)b.focus()},50)}
 function closeMood(){if(!moodOpen)return;moodOpen=false;document.getElementById("moodp").classList.remove("open");document.getElementById("moodbk").classList.remove("open");document.getElementById("moodp").setAttribute("aria-hidden","true");document.documentElement.classList.remove("moodopen");if(open<0&&!cartOpen)document.documentElement.style.overflow="";var b=document.getElementById("moodbtn");if(b)b.focus()}
 var MOOD=[
-"images/img-30.jpg",
-"images/img-31.jpg",
-"images/img-32.jpg",
-"images/img-33.jpg",
-"images/img-34.jpg",
-"images/img-35.jpg",
-"images/img-36.jpg",
-"images/img-37.jpg",
-"images/img-38.jpg",
-"images/img-39.jpg",
-"images/img-40.jpg",
-"images/img-41.jpg",
-"images/img-42.jpg",
-"images/img-43.jpg",
-"images/img-44.jpg",
-"images/img-45.jpg",
-"images/img-46.jpg",
-"images/img-47.jpg",
-"images/img-48.jpg",
-"images/img-49.jpg",
-"images/img-50.jpg"];
+"img-30.jpg",
+"img-31.jpg",
+"img-32.jpg",
+"img-33.jpg",
+"img-34.jpg",
+"img-35.jpg",
+"img-36.jpg",
+"img-37.jpg",
+"img-38.jpg",
+"img-39.jpg",
+"img-40.jpg",
+"img-41.jpg",
+"img-42.jpg",
+"img-43.jpg",
+"img-44.jpg",
+"img-45.jpg",
+"img-46.jpg",
+"img-47.jpg",
+"img-48.jpg",
+"img-49.jpg",
+"img-50.jpg"];
 (function(){var g=document.getElementById("mgrid"),n=MOOD.length||6,s="";for(var i=0;i<n;i++)s+='<div class="mt">'+(MOOD[i]?'<img src="'+MOOD[i]+'" alt="">':'')+'</div>';g.innerHTML=s})();
 render(cur);route();
 </script>
