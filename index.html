@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Glowing Candle</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#5E2D38;--teal:#D2BEA0;--sky:#EFE3D1;--beige:#F6E9DA;--white:#FFFFFF;--hbg:#5E2D38;--hfg:#F6E9DA;--hbtn:#F6E9DA;--hbtnfg:#5E2D38;--hov:#D2BEA0;--hovfg:#5E2D38;
 --bg:var(--beige);--card:var(--white);--text:var(--navy);--muted:var(--navy);--line:#D2BEA0;
@@ -14,7 +14,7 @@ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:en
 html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
 *,*::before,*::after{box-sizing:inherit}
 body{margin:0;background:var(--bg);color:var(--text);font-family:"Readex Pro",system-ui,sans-serif;line-height:1.7}
-html[lang="en"] body{font-family:"Cormorant Garamond",Georgia,serif;font-size:19px}
+html[lang="en"] body{font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px}
 header{background:var(--hbg);color:var(--hfg);text-align:center;padding:28px 20px 72px;position:relative;overflow:hidden}
 nav{display:flex;justify-content:flex-start;align-items:center;margin:0 0 48px;font-size:15px}
 nav b{font-weight:600;letter-spacing:.04em}
@@ -27,13 +27,13 @@ button,.btn{font:inherit;cursor:pointer}
 .wick{width:3px;height:16px;background:var(--sky);margin:0 auto 22px;border-radius:2px;opacity:.7}
 @keyframes flick{0%,100%{transform:scale(1,1) rotate(-1deg)}30%{transform:scale(.94,1.06) rotate(1.5deg)}60%{transform:scale(1.04,.97) rotate(-1deg)}}
 @media (prefers-reduced-motion:reduce){.flame{animation:none}}
-h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(44px,9vw,84px);line-height:1.05;margin:0 0 14px}
+h1{font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:500;font-size:clamp(44px,9vw,84px);line-height:1.05;margin:0 0 14px}
 html[lang="ar"] h1{font-family:"Readex Pro",sans-serif;font-weight:300;line-height:1.4}
 header p{max-width:34ch;margin:0 auto 28px;color:var(--hfg);font-size:1.05em}
 .btn{display:inline-block;background:var(--hbtn);color:var(--hbtnfg);text-decoration:none;border:0;border-radius:999px;padding:12px 28px;font-weight:600}
 .btn:hover{background:var(--sky)}
 main{max-width:1000px;margin:0 auto;padding:56px 20px}
-h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:34px;margin:0 0 28px}
+h2{font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:600;font-size:34px;margin:0 0 28px}
 html[lang="ar"] h2{font-family:"Readex Pro",sans-serif;font-weight:600;font-size:28px}
 .grid{display:grid;align-items:stretch;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}@media (max-width:520px){.grid{gap:12px}.body{padding:12px 12px 16px}.body h3{font-size:.95em}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
@@ -71,7 +71,7 @@ a.card{text-decoration:none;color:inherit;cursor:pointer;transition:transform .2
 .custom{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .cwrap{max-width:1000px;margin:0 auto;padding:48px 20px}
 .cintro{max-width:60ch;margin:0 0 24px}
-.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-bottom:22px}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:22px}
 .cgrid label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.95em}
 .cgrid .full{grid-column:1/-1}
 .custom input,.custom select,.custom textarea{font:inherit;font-weight:400;width:100%;padding:10px 12px;border:1px solid var(--navy);border-radius:8px;background:var(--bg);color:var(--text)}
@@ -132,6 +132,28 @@ button.dorder{font:inherit;font-weight:600;border:0;cursor:pointer}
 .cphoto{display:flex;align-items:center;gap:10px;margin:6px 0;font-size:.85em;color:var(--muted)}.cphoto img{width:44px;height:44px;object-fit:cover;border-radius:6px}
 .detail .sw button.chip{width:auto;height:auto;border-radius:999px;padding:8px 18px;border:2px solid var(--navy);box-shadow:none;background:transparent;color:var(--text);font:inherit;cursor:pointer}.detail .sw button.chip[aria-pressed="true"]{background:var(--navy);color:var(--beige);box-shadow:none}
 .body .price{margin-top:auto;padding-top:6px}
+[hidden]{display:none!important}
+.vidsec{max-width:1000px;margin:0 auto;padding:40px 20px 0}
+.vidbox{position:relative;border-radius:8px;overflow:hidden;background:#000}
+.vidbox video{display:block;width:100%;max-height:80vh;object-fit:contain}
+.vsnd{position:absolute;right:12px;bottom:12px;font:inherit;font-size:.85em;background:rgba(0,0,0,.55);color:#fff;border:0;border-radius:999px;padding:6px 14px;cursor:pointer}
+.custom input:not([type=file]),.custom select{height:46px;box-sizing:border-box}
+.custom textarea{box-sizing:border-box;min-height:110px}
+.custom input[type=file]{height:auto}
+@media (max-width:480px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-color-scheme:dark){
+.dorder,.custom .dorder{background:var(--teal);color:var(--navy)}
+.btn2,.custom .btn2{border-color:var(--teal);color:var(--text)}
+.qty{border-color:var(--teal)}.qty button{background:var(--teal);color:var(--navy)}
+.detail .sw button.chip,.chip{border-color:var(--teal);color:var(--text)}
+.detail .sw button.chip[aria-pressed="true"],.chip[aria-pressed="true"]{background:var(--teal);color:var(--navy)}
+.back,.pbtn,.dnote{border-color:var(--teal)}
+}
+@media (max-width:600px){.custom .dorder,.custom .btn2{display:block;width:100%;box-sizing:border-box;text-align:center;margin:0 0 12px}}
+.custom input[type=date]{display:block;width:100%;min-width:0;max-width:100%;-webkit-appearance:none;appearance:none;text-align:left;line-height:normal;padding:0 12px;box-sizing:border-box;height:46px;min-height:46px}
+.custom input[type=date]::-webkit-date-and-time-value{text-align:left;min-height:1.2em}
+.custom input[type=date]::-webkit-calendar-picker-indicator{opacity:.8}
+.custom label{min-width:0}
 </style>
 </head>
 <body>
@@ -142,6 +164,9 @@ button.dorder{font:inherit;font-weight:600;border:0;cursor:pointer}
   <p data-en="Handmade candles that make any room feel calm." data-ar="شموع مصنوعة يدويًا تمنح أي غرفة هدوءًا ودفئًا.">Handmade candles that make any room feel calm.</p>
   <a class="btn" href="#shop" data-en="Shop candles" data-ar="تسوّقي الشموع">Shop candles</a> <a class="btn alt" href="#custom-orders" data-en="Custom orders" data-ar="طلبات خاصة">Custom orders</a>
 </header>
+<section id="video" class="vidsec" hidden>
+ <div class="vidbox"><video id="sv" muted loop playsinline preload="metadata"><source src="video.mp4" type="video/mp4"></video><button type="button" id="vsnd" class="vsnd" onclick="toggleSound()">Sound off</button></div>
+</section>
 <main id="shop">
   <h2 data-en="Our candles" data-ar="شموعنا">Our candles</h2>
   <div class="grid" id="grid"></div>
@@ -155,7 +180,7 @@ button.dorder{font:inherit;font-weight:600;border:0;cursor:pointer}
    <label><span data-en="Candle type" data-ar="نوع الشمعة">Candle type</span><select id="c-type"><option value="" data-en="Not sure yet, suggest for me" data-ar="لست متأكدة بعد، اقترحوا لي">Not sure yet, suggest for me</option></select></label>
    <label><span data-en="Quantity" data-ar="الكمية">Quantity</span><input id="c-qty" type="number" min="1" inputmode="numeric" value="10"></label>
    <label><span data-en="Date needed" data-ar="التاريخ المطلوب">Date needed</span><input id="c-date" type="date"></label>
-   <label class="full"><span data-en="Colors or theme" data-ar="الألوان أو الموضوع">Colors or theme</span><input id="c-col" type="text" data-ph-en="e.g. pastel pink and gold" data-ph-ar="مثال: وردي هادئ وذهبي"></label>
+   <label class="full"><span data-en="Colors or theme" data-ar="الألوان أو الموضوع">Colors or theme</span><input id="c-col" type="text" data-ph-en="e.g. green and red" data-ph-ar="مثال: أخضر وأحمر"></label>
    <label class="full"><span data-en="Name or text on the tag" data-ar="الاسم أو النص على البطاقة">Name or text on the tag</span><input id="c-name" type="text" data-ph-en="e.g. Sara &amp; Omar, 12 June" data-ph-ar="مثال: سارة وعمر، ١٢ يونيو"></label>
    <label class="full"><span data-en="Notes" data-ar="ملاحظات">Notes</span><textarea id="c-notes" data-ph-en="Anything else we should know" data-ph-ar="أي تفاصيل أخرى تودين إخبارنا بها"></textarea></label>
    <label class="full"><span>Add a photo (optional)</span><input id="c-photo" type="file" accept="image/*" onchange="pickCP(this)"><div id="c-prev" class="pprev"></div></label>
@@ -299,6 +324,12 @@ var MOOD=[
 "img-49.jpg",
 "img-50.jpg"];
 (function(){var g=document.getElementById("mgrid"),n=MOOD.length||6,s="";for(var i=0;i<n;i++)s+='<div class="mt">'+(MOOD[i]?'<img src="'+MOOD[i]+'" alt="">':'')+'</div>';g.innerHTML=s})();
+(function(){var v=document.getElementById("sv"),s=document.getElementById("video");if(!v)return;
+ v.querySelector("source").addEventListener("error",function(){s.hidden=true});
+ v.addEventListener("loadedmetadata",function(){s.hidden=false});
+ if(window.IntersectionObserver){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var r=v.play();if(r&&r.catch)r.catch(function(){})}else v.pause()})},{threshold:.5}).observe(v)}else{v.setAttribute("controls","")}
+})();
+function toggleSound(){var v=document.getElementById("sv");v.muted=!v.muted;document.getElementById("vsnd").textContent=v.muted?"Sound off":"Sound on"}
 render(cur);route();
 </script>
 </body>
